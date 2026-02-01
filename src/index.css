@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-neon-purple: #b026ff;
+  --color-neon-cyan: #00ffee;
+  --color-neon-orange: #ff9900;
+  --color-neon-pink: #ff00ff;
+  --color-neon-green: #39ff14;
+  --color-neon-red: #ff073a;
+  --color-neon-blue: #00f3ff; /* Using a vibrant cyan-blue or electric blue */
+  /* Actually user asked for Blue for 'Yo Nunca'. Let's give a distinct Deep Blue or Electric Blue. */
+  /* Re-adjusting: neon-cyan is 00ffee. Let's make neon-blue #0044ff or similar? Neon blue is usually lighter. Let's try #2E2EFF */
+  --color-neon-blue-real: #1F51FF; 
+  --color-neon-yellow: #ffff00;
+  
+  --font-sans: 'Montserrat', 'Poppins', sans-serif;
+}
+
+@utility glass {
+  @apply bg-white/10 backdrop-blur-lg border border-white/20;
+}
+
+@utility neon-text {
+  text-shadow: 0 0 10px currentColor;
+}
+
+@utility neon-box {
+  box-shadow: 0 0 20px currentColor;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-white font-sans antialiased overflow-hidden;
+  }
+}
